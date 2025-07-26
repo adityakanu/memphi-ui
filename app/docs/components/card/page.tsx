@@ -71,12 +71,12 @@ export default function CardPage() {
                 {activeTab === "preview" ? (
                   <div className="bg-retro-8 p-4 sm:p-6 border-2 sm:border-4 border-black rounded-lg">
                     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-                      <Card>
+                      <Card className="flex flex-col h-full">
                         <CardHeader>
                           <CardTitle>Default Card</CardTitle>
                           <CardDescription>Clean and modular design</CardDescription>
                         </CardHeader>
-                        <CardContent>
+                        <CardContent className="flex-1">
                           <p className="text-gray-700">Perfect for building complex components with Memphis styling.</p>
                         </CardContent>
                         <CardFooter>
@@ -84,12 +84,12 @@ export default function CardPage() {
                         </CardFooter>
                       </Card>
 
-                      <Card shadowColor="red">
+                      <Card shadowColor="red" className="flex flex-col h-full">
                         <CardHeader>
                           <CardTitle>Red Shadow</CardTitle>
                           <CardDescription>With colored shadow</CardDescription>
                         </CardHeader>
-                        <CardContent>
+                        <CardContent className="flex-1">
                           <p className="text-gray-700">Add personality with vibrant shadow colors.</p>
                         </CardContent>
                         <CardFooter>
@@ -97,12 +97,12 @@ export default function CardPage() {
                         </CardFooter>
                       </Card>
 
-                      <Card shadowColor="blue">
+                      <Card shadowColor="blue" className="flex flex-col h-full">
                         <CardHeader>
                           <CardTitle>Blue Shadow</CardTitle>
                           <CardDescription>Professional look</CardDescription>
                         </CardHeader>
-                        <CardContent>
+                        <CardContent className="flex-1">
                           <p className="text-gray-700">Great for business applications.</p>
                         </CardContent>
                         <CardFooter>
@@ -243,12 +243,12 @@ export default function CardPage() {
                 {activeTab === "preview" ? (
                   <div className="bg-retro-8 p-4 sm:p-6 border-2 sm:border-4 border-black rounded-lg">
                     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-                      <Card variant="tilt">
+                      <Card variant="tilt" className="flex flex-col h-full">
                         <CardHeader>
                           <CardTitle>Tilted Card</CardTitle>
                           <CardDescription>Hover for animation</CardDescription>
                         </CardHeader>
-                        <CardContent>
+                        <CardContent className="flex-1">
                           <p className="text-gray-700">Starts tilted and straightens on hover with scale effect.</p>
                         </CardContent>
                         <CardFooter>
@@ -256,12 +256,12 @@ export default function CardPage() {
                         </CardFooter>
                       </Card>
 
-                      <Card variant="tilt" shadowColor="purple">
+                      <Card variant="tilt" shadowColor="purple" className="flex flex-col h-full">
                         <CardHeader>
                           <CardTitle>Purple Tilt</CardTitle>
                           <CardDescription>Playful animation</CardDescription>
                         </CardHeader>
-                        <CardContent>
+                        <CardContent className="flex-1">
                           <p className="text-gray-700">Perfect for creative interfaces with personality.</p>
                         </CardContent>
                         <CardFooter>
@@ -269,12 +269,12 @@ export default function CardPage() {
                         </CardFooter>
                       </Card>
 
-                      <Card variant="tilt" shadowColor="yellow">
+                      <Card variant="tilt" shadowColor="yellow" className="flex flex-col h-full">
                         <CardHeader>
                           <CardTitle>Yellow Tilt</CardTitle>
                           <CardDescription>Attention-grabbing</CardDescription>
                         </CardHeader>
-                        <CardContent>
+                        <CardContent className="flex-1">
                           <p className="text-gray-700">Great for featured content or call-to-action cards.</p>
                         </CardContent>
                         <CardFooter>
